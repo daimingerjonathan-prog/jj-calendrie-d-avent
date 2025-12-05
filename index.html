@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+     <head>
+        <meta charset="UTF-8">
+        <title>JJ</title>
+        <link rel="stylesheet" href="styles.css">
+     </head>
+     <body>
+      <!-- Passwort-Modal -->
+      <div id="password-modal" class="password-modal">
+        <div class="password-box">
+            <h2>Passwort eingeben</h2>
+            <input type="password" id="password-input" placeholder="Passwort" />
+            <button id="password-submit" type="button">OK</button>
+            <p id="password-error" class="error hidden">Falsches Passwort</p>
+        </div>
+      </div>
+
+      <!-- ALLES, was versteckt sein soll, kommt hier rein -->
+      <div id="main-content" class="hidden">
+        <h1>JJ season 1 in 24 episodes</h1>
+        <div id="calendar"></div>
+      </div>
+
+      <div id="modal" class="hidden">
+        <div id="modal-content">
+            <span id="close">&times;</span>
+            <h2 id="modal-title"></h2>
+            <img id="modal-image" src="" alt="">
+            <video id="modal-video" controls class="hidden"></video>
+            <p id="modal-text"></p>
+        </div>
+      </div>
+
+      <script src="script.js"></script>
+      
+   </body>
+
+</html>

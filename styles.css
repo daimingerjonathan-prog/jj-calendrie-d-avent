@@ -1,0 +1,203 @@
+
+
+
+
+#calendar {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: 20px auto;
+    transform: rotate(-90deg);
+    transform-origin: center center;
+}
+.door {
+    position: absolute;         
+    width: 90px;
+    height: 90px;
+    background-color: #ffffff;
+    border: 2px solid #d0b3ff;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #6a0099;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* obere „Bögen“ des Herzens */
+.door:nth-child(1)  { top: 2%;  left: 30%; }
+.door:nth-child(2)  { top: 2%;  left: 55%; }
+.door:nth-child(3)  { top: 13%; left: 20%; }
+.door:nth-child(4)  { top: 13%; left: 40%; }
+.door:nth-child(5)  { top: 13%; left: 60%; }
+.door:nth-child(6)  { top: 13%; left: 80%; }
+
+/* mittlerer Bereich */
+.door:nth-child(7)  { top: 25%; left: 15%; }
+.door:nth-child(8)  { top: 25%; left: 35%; }
+.door:nth-child(9)  { top: 25%; left: 55%; }
+.door:nth-child(10) { top: 25%; left: 75%; }
+
+.door:nth-child(11) { top: 37%; left: 20%; }
+.door:nth-child(12) { top: 37%; left: 40%; }
+.door:nth-child(13) { top: 37%; left: 60%; }
+.door:nth-child(14) { top: 37%; left: 80%; }
+
+/* nach unten zulaufendes Herz */
+.door:nth-child(15) { top: 49%; left: 25%; }
+.door:nth-child(16) { top: 49%; left: 45%; }
+.door:nth-child(17) { top: 49%; left: 65%; }
+
+.door:nth-child(18) { top: 61%; left: 30%; }
+.door:nth-child(19) { top: 61%; left: 50%; }
+.door:nth-child(20) { top: 61%; left: 70%; }
+
+.door:nth-child(21) { top: 73%; left: 35%; }
+.door:nth-child(22) { top: 73%; left: 55%; }
+
+.door:nth-child(23) { top: 82%; left: 45%; }
+.door:nth-child(24) { top: 93%; left: 48%; } /* Spitze unten */
+
+
+.door:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+#main-content.hidden {
+    display: none;
+}
+
+
+#modal {
+     position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#modal.hidden {
+    display: none;
+}
+
+#modal-content {
+     background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+}
+
+.door.today {
+    background-color: #ffe6ff;
+    border-color: #ff66cc;
+    box-shadow: 0 0 10px rgba(6, 3, 5, 0.7);
+}
+
+#modal-image,
+#modal-video{
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.door.locked{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.door.opened{
+    opacity: 1;
+    background-color: #f8ddff;
+    border-color: #c24be0;
+}
+
+/* Passwort-Modal Hintergrund */
+.password-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;    /* über allen Türen */
+}
+.password-modal.hidden {
+    display: none;
+}
+
+/* Box */
+.password-box {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    width: 300px;
+    text-align: center;
+}
+
+.password-box input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 2px solid #d0b3ff;
+    border-radius: 6px;
+}
+
+.password-box button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #b84de9;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.password-box button:hover {
+    background: #9d34cc;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+/* Standardzustand: KEIN Hintergrundbild */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0b1020;  /* oder eine andere neutrale Farbe */
+}
+
+/* Wird erst nach Passwort-Eingabe aktiv */
+body.bg-visible {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    position: absolute;
+    top: 600px;
+    left: 300px;
+    transform-origin: left top;
+    transform: rotate(-90deg);
+}
