@@ -107,7 +107,12 @@
     box-shadow: 0 0 10px rgba(6, 3, 5, 0.7);
 }
 
-#modal-image,
+#modal-video-container {
+  margin-top: 1rem;
+  width: 100%;
+  max-width: 900px;
+}
+
 #modal-video{
     max-width: 100%;
     border-radius: 8px;
